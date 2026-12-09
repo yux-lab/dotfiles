@@ -2,7 +2,7 @@
 1. **Install Zsh** Download from [MSYS2 Packages](https://packages.msys2.org/packages/zsh?repo=msys&variant=x86_64). Extract the archive twice and move the contents to your `Git/` directory
 
 2. **Set Zsh as Default Shell**
-Refer to `~/.bashrc`
+Refer to `~/.bashrc` / `~/.bash.bashrc`
 ```bash
 # vim ~/.bashrc
 if [ -t 1 ]; then
